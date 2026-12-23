@@ -2,7 +2,7 @@
 
 > Manages government-funded skill-training programmes end to end: enquiries and admissions, batches, attendance, assessments, certificates, placements and scheme finance.
 
-**My role:** Laravel developer: data model, Livewire screens and business services. Built at ECareerPluz (2026).
+**My role:** Laravel developer: data model, Livewire screens and business services. Built at ECareerPluz.
 **Scale:** ~39 Eloquent models · 20 migrations · Livewire 3 components
 
 ## Tech stack
@@ -19,8 +19,8 @@ Laravel 12 · Livewire 3 · PHP 8.2 · MySQL · spatie/laravel-permission · dom
 
 ---
 
-### 📝 About this repository
+## About this repository
 
-This is a **case study**. The source code belongs to the company and client I built it for, so it isn't published here. This page describes my role, the architecture and the features. I can walk through the design and code in an interview.
+This is a case study. The source code belongs to the company and client I built it for, so it isn't published here. This page describes my role, the architecture and the features. I'm happy to talk through the design in an interview.
 
 Built by [Prakash Raj](https://github.com/PrakashCyborG) · [Portfolio](https://prakashraj-web-developer.netlify.app) · [LinkedIn](https://www.linkedin.com/in/prakash-raj-5b2046419)
